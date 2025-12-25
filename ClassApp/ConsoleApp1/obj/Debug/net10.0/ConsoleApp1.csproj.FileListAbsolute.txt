@@ -1,0 +1,14 @@
+/Users/puneetsingh/Desktop/ClassApp/ConsoleApp1/obj/Debug/net10.0/ConsoleApp1.GeneratedMSBuildEditorConfig.editorconfig
+/Users/puneetsingh/Desktop/ClassApp/ConsoleApp1/obj/Debug/net10.0/ConsoleApp1.AssemblyInfoInputs.cache
+/Users/puneetsingh/Desktop/ClassApp/ConsoleApp1/obj/Debug/net10.0/ConsoleApp1.AssemblyInfo.cs
+/Users/puneetsingh/Desktop/ClassApp/ConsoleApp1/obj/Debug/net10.0/ConsoleApp1.csproj.CoreCompileInputs.cache
+/Users/puneetsingh/Desktop/ClassApp/ConsoleApp1/bin/Debug/net10.0/ConsoleApp1
+/Users/puneetsingh/Desktop/ClassApp/ConsoleApp1/bin/Debug/net10.0/ConsoleApp1.deps.json
+/Users/puneetsingh/Desktop/ClassApp/ConsoleApp1/bin/Debug/net10.0/ConsoleApp1.runtimeconfig.json
+/Users/puneetsingh/Desktop/ClassApp/ConsoleApp1/bin/Debug/net10.0/ConsoleApp1.dll
+/Users/puneetsingh/Desktop/ClassApp/ConsoleApp1/bin/Debug/net10.0/ConsoleApp1.pdb
+/Users/puneetsingh/Desktop/ClassApp/ConsoleApp1/obj/Debug/net10.0/ConsoleApp1.dll
+/Users/puneetsingh/Desktop/ClassApp/ConsoleApp1/obj/Debug/net10.0/refint/ConsoleApp1.dll
+/Users/puneetsingh/Desktop/ClassApp/ConsoleApp1/obj/Debug/net10.0/ConsoleApp1.pdb
+/Users/puneetsingh/Desktop/ClassApp/ConsoleApp1/obj/Debug/net10.0/ConsoleApp1.genruntimeconfig.cache
+/Users/puneetsingh/Desktop/ClassApp/ConsoleApp1/obj/Debug/net10.0/ref/ConsoleApp1.dll
